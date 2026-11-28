@@ -1,0 +1,12 @@
+MAILCRAFT FREE STARTER PACK — LICENSE AGREEMENT (v1.0)
+======================================================
+
+Copyright (c) 2026 MailCraft Studio. All rights reserved.
+
+PERMITTED USE:
+- You MAY use, modify, and deploy these 5 starter email templates in unlimited personal or commercial websites, SaaS applications, and client projects.
+
+RESTRICTIONS:
+- You MAY NOT redistribute, resell, sublicense, or publish these templates (modified or unmodified) as a competing template kit, theme, UI library, or standalone download pack.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
